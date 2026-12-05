@@ -1,0 +1,2136 @@
+{
+  "version": 3,
+  "note": "SafeSignal code-word dictionary. Matching ignores case, leetspeak (sh4rmuta), spaced letters (s.h.a.r.m.u.t.a) and stretched letters. Approved community suggestions are added at runtime from the backend.",
+  "terms": [
+    {
+      "term": "i will kill you",
+      "category": "THREAT",
+      "lang": "en"
+    },
+    {
+      "term": "i'll kill you",
+      "category": "THREAT",
+      "lang": "en"
+    },
+    {
+      "term": "kill you",
+      "category": "THREAT",
+      "lang": "en"
+    },
+    {
+      "term": "hurt you",
+      "category": "THREAT",
+      "lang": "en"
+    },
+    {
+      "term": "you will regret",
+      "category": "THREAT",
+      "lang": "en"
+    },
+    {
+      "term": "you'll regret",
+      "category": "THREAT",
+      "lang": "en"
+    },
+    {
+      "term": "you will pay",
+      "category": "THREAT",
+      "lang": "en"
+    },
+    {
+      "term": "you'll pay for this",
+      "category": "THREAT",
+      "lang": "en"
+    },
+    {
+      "term": "i will find you",
+      "category": "THREAT",
+      "lang": "en"
+    },
+    {
+      "term": "i'll find you",
+      "category": "THREAT",
+      "lang": "en"
+    },
+    {
+      "term": "watch your back",
+      "category": "THREAT",
+      "lang": "en"
+    },
+    {
+      "term": "you are dead",
+      "category": "THREAT",
+      "lang": "en"
+    },
+    {
+      "term": "you're dead",
+      "category": "THREAT",
+      "lang": "en"
+    },
+    {
+      "term": "beat you",
+      "category": "THREAT",
+      "lang": "en"
+    },
+    {
+      "term": "acid",
+      "category": "THREAT",
+      "lang": "en"
+    },
+    {
+      "term": "egedlishalew",
+      "category": "THREAT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "egedlihalew",
+      "category": "THREAT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "egelshalew",
+      "category": "THREAT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "tayalesh",
+      "category": "THREAT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "agenyishalew",
+      "category": "THREAT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "agegnshalew",
+      "category": "THREAT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "እገድልሻለሁ",
+      "category": "THREAT",
+      "lang": "am"
+    },
+    {
+      "term": "እገድልሃለሁ",
+      "category": "THREAT",
+      "lang": "am"
+    },
+    {
+      "term": "እገልሻለሁ",
+      "category": "THREAT",
+      "lang": "am"
+    },
+    {
+      "term": "እገልሃለሁ",
+      "category": "THREAT",
+      "lang": "am"
+    },
+    {
+      "term": "ትሞቻለሽ",
+      "category": "THREAT",
+      "lang": "am"
+    },
+    {
+      "term": "ታያለሽ",
+      "category": "THREAT",
+      "lang": "am"
+    },
+    {
+      "term": "አገኝሻለሁ",
+      "category": "THREAT",
+      "lang": "am"
+    },
+    {
+      "term": "አጠፋሻለሁ",
+      "category": "THREAT",
+      "lang": "am"
+    },
+    {
+      "term": "እመታሻለሁ",
+      "category": "THREAT",
+      "lang": "am"
+    },
+    {
+      "term": "ክቐትለኪ",
+      "category": "THREAT",
+      "lang": "ti"
+    },
+    {
+      "term": "ክቐትለካ",
+      "category": "THREAT",
+      "lang": "ti"
+    },
+    {
+      "term": "ክረኽበኪ",
+      "category": "THREAT",
+      "lang": "ti"
+    },
+    {
+      "term": "ክትጠዓሲ",
+      "category": "THREAT",
+      "lang": "ti"
+    },
+    {
+      "term": "your nudes",
+      "category": "BLACKMAIL",
+      "lang": "en"
+    },
+    {
+      "term": "nude",
+      "category": "BLACKMAIL",
+      "lang": "en"
+    },
+    {
+      "term": "nudes",
+      "category": "BLACKMAIL",
+      "lang": "en"
+    },
+    {
+      "term": "private photos",
+      "category": "BLACKMAIL",
+      "lang": "en"
+    },
+    {
+      "term": "i will leak",
+      "category": "BLACKMAIL",
+      "lang": "en"
+    },
+    {
+      "term": "i'll leak",
+      "category": "BLACKMAIL",
+      "lang": "en"
+    },
+    {
+      "term": "expose you",
+      "category": "BLACKMAIL",
+      "lang": "en"
+    },
+    {
+      "term": "send to your family",
+      "category": "BLACKMAIL",
+      "lang": "en"
+    },
+    {
+      "term": "fotoshn",
+      "category": "BLACKMAIL",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "fotoshin",
+      "category": "BLACKMAIL",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "elitfalew",
+      "category": "BLACKMAIL",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "ፎቶሽን",
+      "category": "BLACKMAIL",
+      "lang": "am"
+    },
+    {
+      "term": "ፎቶዎችሽን",
+      "category": "BLACKMAIL",
+      "lang": "am"
+    },
+    {
+      "term": "ምስልሽን",
+      "category": "BLACKMAIL",
+      "lang": "am"
+    },
+    {
+      "term": "እለጥፋለሁ",
+      "category": "BLACKMAIL",
+      "lang": "am"
+    },
+    {
+      "term": "አጋልጥሻለሁ",
+      "category": "BLACKMAIL",
+      "lang": "am"
+    },
+    {
+      "term": "ለቤተሰብሽ",
+      "category": "BLACKMAIL",
+      "lang": "am"
+    },
+    {
+      "term": "ለሁሉም እነግራለሁ",
+      "category": "BLACKMAIL",
+      "lang": "am"
+    },
+    {
+      "term": "ስእልኪ",
+      "category": "BLACKMAIL",
+      "lang": "ti"
+    },
+    {
+      "term": "ክዝርግሖ",
+      "category": "BLACKMAIL",
+      "lang": "ti"
+    },
+    {
+      "term": "i know where you live",
+      "category": "STALKING",
+      "lang": "en"
+    },
+    {
+      "term": "i know where you are",
+      "category": "STALKING",
+      "lang": "en"
+    },
+    {
+      "term": "i'm watching you",
+      "category": "STALKING",
+      "lang": "en"
+    },
+    {
+      "term": "i am watching you",
+      "category": "STALKING",
+      "lang": "en"
+    },
+    {
+      "term": "i see you",
+      "category": "STALKING",
+      "lang": "en"
+    },
+    {
+      "term": "i saw you today",
+      "category": "STALKING",
+      "lang": "en"
+    },
+    {
+      "term": "i know your house",
+      "category": "STALKING",
+      "lang": "en"
+    },
+    {
+      "term": "i followed you",
+      "category": "STALKING",
+      "lang": "en"
+    },
+    {
+      "term": "your location",
+      "category": "STALKING",
+      "lang": "en"
+    },
+    {
+      "term": "betshin awkalew",
+      "category": "STALKING",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "bet shin awkalew",
+      "category": "STALKING",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "eyayeshign new",
+      "category": "STALKING",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "ቤትሽን አውቃለሁ",
+      "category": "STALKING",
+      "lang": "am"
+    },
+    {
+      "term": "የት እንዳለሽ አውቃለሁ",
+      "category": "STALKING",
+      "lang": "am"
+    },
+    {
+      "term": "እያየሁሽ ነው",
+      "category": "STALKING",
+      "lang": "am"
+    },
+    {
+      "term": "ተከትዬሽ",
+      "category": "STALKING",
+      "lang": "am"
+    },
+    {
+      "term": "ዛሬ አየሁሽ",
+      "category": "STALKING",
+      "lang": "am"
+    },
+    {
+      "term": "ገዛኺ እፈልጥ",
+      "category": "STALKING",
+      "lang": "ti"
+    },
+    {
+      "term": "ኣበይ ከም ዘለኺ እፈልጥ",
+      "category": "STALKING",
+      "lang": "ti"
+    },
+    {
+      "term": "bitch",
+      "category": "HARASSMENT",
+      "lang": "en"
+    },
+    {
+      "term": "whore",
+      "category": "HARASSMENT",
+      "lang": "en"
+    },
+    {
+      "term": "slut",
+      "category": "HARASSMENT",
+      "lang": "en"
+    },
+    {
+      "term": "stupid",
+      "category": "HARASSMENT",
+      "lang": "en"
+    },
+    {
+      "term": "ugly",
+      "category": "HARASSMENT",
+      "lang": "en"
+    },
+    {
+      "term": "worthless",
+      "category": "HARASSMENT",
+      "lang": "en"
+    },
+    {
+      "term": "shut up",
+      "category": "HARASSMENT",
+      "lang": "en"
+    },
+    {
+      "term": "nobody loves you",
+      "category": "HARASSMENT",
+      "lang": "en"
+    },
+    {
+      "term": "sharmuta",
+      "category": "HARASSMENT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "dedeb",
+      "category": "HARASSMENT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "bushti",
+      "category": "HARASSMENT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "ሸርሙጣ",
+      "category": "HARASSMENT",
+      "lang": "am"
+    },
+    {
+      "term": "ደደብ",
+      "category": "HARASSMENT",
+      "lang": "am"
+    },
+    {
+      "term": "ቡሽቲ",
+      "category": "HARASSMENT",
+      "lang": "am"
+    },
+    {
+      "term": "አስቀያሚ",
+      "category": "HARASSMENT",
+      "lang": "am"
+    },
+    {
+      "term": "ዋጋ ቢስ",
+      "category": "HARASSMENT",
+      "lang": "am"
+    },
+    {
+      "term": "ዝምበይ",
+      "category": "HARASSMENT",
+      "lang": "ti"
+    },
+    {
+      "term": "you won",
+      "category": "SCAM",
+      "lang": "en"
+    },
+    {
+      "term": "you have won",
+      "category": "SCAM",
+      "lang": "en"
+    },
+    {
+      "term": "you've won",
+      "category": "SCAM",
+      "lang": "en"
+    },
+    {
+      "term": "winner",
+      "category": "SCAM",
+      "lang": "en"
+    },
+    {
+      "term": "prize",
+      "category": "SCAM",
+      "lang": "en"
+    },
+    {
+      "term": "lottery",
+      "category": "SCAM",
+      "lang": "en"
+    },
+    {
+      "term": "jackpot",
+      "category": "SCAM",
+      "lang": "en"
+    },
+    {
+      "term": "gift card",
+      "category": "SCAM",
+      "lang": "en"
+    },
+    {
+      "term": "send money",
+      "category": "SCAM",
+      "lang": "en"
+    },
+    {
+      "term": "send me money",
+      "category": "SCAM",
+      "lang": "en"
+    },
+    {
+      "term": "transfer",
+      "category": "SCAM",
+      "lang": "en"
+    },
+    {
+      "term": "deposit",
+      "category": "SCAM",
+      "lang": "en"
+    },
+    {
+      "term": "investment",
+      "category": "SCAM",
+      "lang": "en"
+    },
+    {
+      "term": "double your money",
+      "category": "SCAM",
+      "lang": "en"
+    },
+    {
+      "term": "guaranteed profit",
+      "category": "SCAM",
+      "lang": "en"
+    },
+    {
+      "term": "processing fee",
+      "category": "SCAM",
+      "lang": "en"
+    },
+    {
+      "term": "registration fee",
+      "category": "SCAM",
+      "lang": "en"
+    },
+    {
+      "term": "loan approved",
+      "category": "SCAM",
+      "lang": "en"
+    },
+    {
+      "term": "job offer",
+      "category": "SCAM",
+      "lang": "en"
+    },
+    {
+      "term": "work from home",
+      "category": "SCAM",
+      "lang": "en"
+    },
+    {
+      "term": "telebirr",
+      "category": "SCAM",
+      "lang": "en"
+    },
+    {
+      "term": "cbe birr",
+      "category": "SCAM",
+      "lang": "en"
+    },
+    {
+      "term": "birr",
+      "category": "SCAM",
+      "lang": "en"
+    },
+    {
+      "term": "etb",
+      "category": "SCAM",
+      "lang": "en"
+    },
+    {
+      "term": "crypto",
+      "category": "SCAM",
+      "lang": "en"
+    },
+    {
+      "term": "bitcoin",
+      "category": "SCAM",
+      "lang": "en"
+    },
+    {
+      "term": "birr laki",
+      "category": "SCAM",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "birr lak",
+      "category": "SCAM",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "shilmat",
+      "category": "SCAM",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "ashenfewal",
+      "category": "SCAM",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "ashenfeshal",
+      "category": "SCAM",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "አሸንፈዋል",
+      "category": "SCAM",
+      "lang": "am"
+    },
+    {
+      "term": "አሸንፈሻል",
+      "category": "SCAM",
+      "lang": "am"
+    },
+    {
+      "term": "አሸንፈሃል",
+      "category": "SCAM",
+      "lang": "am"
+    },
+    {
+      "term": "ሽልማት",
+      "category": "SCAM",
+      "lang": "am"
+    },
+    {
+      "term": "ሎተሪ",
+      "category": "SCAM",
+      "lang": "am"
+    },
+    {
+      "term": "ብር ላኪ",
+      "category": "SCAM",
+      "lang": "am"
+    },
+    {
+      "term": "ብር ላክ",
+      "category": "SCAM",
+      "lang": "am"
+    },
+    {
+      "term": "ገንዘብ ላኪ",
+      "category": "SCAM",
+      "lang": "am"
+    },
+    {
+      "term": "ገንዘብ ላክ",
+      "category": "SCAM",
+      "lang": "am"
+    },
+    {
+      "term": "ክፍያ",
+      "category": "SCAM",
+      "lang": "am"
+    },
+    {
+      "term": "ብድር",
+      "category": "SCAM",
+      "lang": "am"
+    },
+    {
+      "term": "ስራ ቅጥር",
+      "category": "SCAM",
+      "lang": "am"
+    },
+    {
+      "term": "ተቀጥረሻል",
+      "category": "SCAM",
+      "lang": "am"
+    },
+    {
+      "term": "ቴሌብር",
+      "category": "SCAM",
+      "lang": "am"
+    },
+    {
+      "term": "ተዓዊትኩም",
+      "category": "SCAM",
+      "lang": "ti"
+    },
+    {
+      "term": "ገንዘብ ስደዱ",
+      "category": "SCAM",
+      "lang": "ti"
+    },
+    {
+      "term": "ገንዘብ ስደዲ",
+      "category": "SCAM",
+      "lang": "ti"
+    },
+    {
+      "term": "verify your account",
+      "category": "PHISHING",
+      "lang": "en"
+    },
+    {
+      "term": "confirm your account",
+      "category": "PHISHING",
+      "lang": "en"
+    },
+    {
+      "term": "account suspended",
+      "category": "PHISHING",
+      "lang": "en"
+    },
+    {
+      "term": "account will be blocked",
+      "category": "PHISHING",
+      "lang": "en"
+    },
+    {
+      "term": "verification code",
+      "category": "PHISHING",
+      "lang": "en"
+    },
+    {
+      "term": "otp",
+      "category": "PHISHING",
+      "lang": "en"
+    },
+    {
+      "term": "pin code",
+      "category": "PHISHING",
+      "lang": "en"
+    },
+    {
+      "term": "your password",
+      "category": "PHISHING",
+      "lang": "en"
+    },
+    {
+      "term": "send the code",
+      "category": "PHISHING",
+      "lang": "en"
+    },
+    {
+      "term": "send me the code",
+      "category": "PHISHING",
+      "lang": "en"
+    },
+    {
+      "term": "click here",
+      "category": "PHISHING",
+      "lang": "en"
+    },
+    {
+      "term": "click the link",
+      "category": "PHISHING",
+      "lang": "en"
+    },
+    {
+      "term": "login here",
+      "category": "PHISHING",
+      "lang": "en"
+    },
+    {
+      "term": "update your details",
+      "category": "PHISHING",
+      "lang": "en"
+    },
+    {
+      "term": "kodun laki",
+      "category": "PHISHING",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "kodu laki",
+      "category": "PHISHING",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "ኮዱን ላኪ",
+      "category": "PHISHING",
+      "lang": "am"
+    },
+    {
+      "term": "ኮዱን ላክ",
+      "category": "PHISHING",
+      "lang": "am"
+    },
+    {
+      "term": "የማረጋገጫ ኮድ",
+      "category": "PHISHING",
+      "lang": "am"
+    },
+    {
+      "term": "የይለፍ ቃል",
+      "category": "PHISHING",
+      "lang": "am"
+    },
+    {
+      "term": "ፓስወርድ",
+      "category": "PHISHING",
+      "lang": "am"
+    },
+    {
+      "term": "ሊንኩን ይጫኑ",
+      "category": "PHISHING",
+      "lang": "am"
+    },
+    {
+      "term": "ሊንኩን ተጫኚ",
+      "category": "PHISHING",
+      "lang": "am"
+    },
+    {
+      "term": "አካውንትዎ ይዘጋል",
+      "category": "PHISHING",
+      "lang": "am"
+    },
+    {
+      "term": "ኮድ ስደዱ",
+      "category": "PHISHING",
+      "lang": "ti"
+    },
+    {
+      "term": "urgent",
+      "category": "URGENCY",
+      "lang": "en"
+    },
+    {
+      "term": "urgently",
+      "category": "URGENCY",
+      "lang": "en"
+    },
+    {
+      "term": "immediately",
+      "category": "URGENCY",
+      "lang": "en"
+    },
+    {
+      "term": "right now",
+      "category": "URGENCY",
+      "lang": "en"
+    },
+    {
+      "term": "within 24 hours",
+      "category": "URGENCY",
+      "lang": "en"
+    },
+    {
+      "term": "today only",
+      "category": "URGENCY",
+      "lang": "en"
+    },
+    {
+      "term": "last chance",
+      "category": "URGENCY",
+      "lang": "en"
+    },
+    {
+      "term": "act now",
+      "category": "URGENCY",
+      "lang": "en"
+    },
+    {
+      "term": "hurry",
+      "category": "URGENCY",
+      "lang": "en"
+    },
+    {
+      "term": "asap",
+      "category": "URGENCY",
+      "lang": "en"
+    },
+    {
+      "term": "tonight",
+      "category": "URGENCY",
+      "lang": "en"
+    },
+    {
+      "term": "ahununu",
+      "category": "URGENCY",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "fetnesh",
+      "category": "URGENCY",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "አሁኑኑ",
+      "category": "URGENCY",
+      "lang": "am"
+    },
+    {
+      "term": "በአስቸኳይ",
+      "category": "URGENCY",
+      "lang": "am"
+    },
+    {
+      "term": "ፈጥነሽ",
+      "category": "URGENCY",
+      "lang": "am"
+    },
+    {
+      "term": "ፈጥነህ",
+      "category": "URGENCY",
+      "lang": "am"
+    },
+    {
+      "term": "ዛሬውኑ",
+      "category": "URGENCY",
+      "lang": "am"
+    },
+    {
+      "term": "የመጨረሻ እድል",
+      "category": "URGENCY",
+      "lang": "am"
+    },
+    {
+      "term": "ብቕልጡፍ",
+      "category": "URGENCY",
+      "lang": "ti"
+    },
+    {
+      "term": "ሕጂ",
+      "category": "URGENCY",
+      "lang": "ti"
+    },
+    {
+      "term": "ጋለሞታ",
+      "category": "HARASSMENT",
+      "lang": "am"
+    },
+    {
+      "term": "ሴሰኛ",
+      "category": "HARASSMENT",
+      "lang": "am"
+    },
+    {
+      "term": "ቅሌታም",
+      "category": "HARASSMENT",
+      "lang": "am"
+    },
+    {
+      "term": "ባለጌ",
+      "category": "HARASSMENT",
+      "lang": "am"
+    },
+    {
+      "term": "ዓሻ",
+      "category": "HARASSMENT",
+      "lang": "ti"
+    },
+    {
+      "term": "ሕሱም",
+      "category": "HARASSMENT",
+      "lang": "ti"
+    },
+    {
+      "term": "sharmouta",
+      "category": "HARASSMENT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "sharmutta",
+      "category": "HARASSMENT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "charmuta",
+      "category": "HARASSMENT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "galemota",
+      "category": "HARASSMENT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "galamota",
+      "category": "HARASSMENT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "sesegna",
+      "category": "HARASSMENT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "seseña",
+      "category": "HARASSMENT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "qiletam",
+      "category": "HARASSMENT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "kiletam",
+      "category": "HARASSMENT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "balege",
+      "category": "HARASSMENT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "dedeb nesh",
+      "category": "HARASSMENT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "askeyami",
+      "category": "HARASSMENT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "waga bis",
+      "category": "HARASSMENT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "zim bey",
+      "category": "HARASSMENT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "thot",
+      "category": "HARASSMENT",
+      "lang": "en"
+    },
+    {
+      "term": "skank",
+      "category": "HARASSMENT",
+      "lang": "en"
+    },
+    {
+      "term": "go back to the kitchen",
+      "category": "HARASSMENT",
+      "lang": "en"
+    },
+    {
+      "term": "you deserve to be raped",
+      "category": "HARASSMENT",
+      "lang": "en"
+    },
+    {
+      "term": "send nudes",
+      "category": "HARASSMENT",
+      "lang": "en"
+    },
+    {
+      "term": "show me your body",
+      "category": "HARASSMENT",
+      "lang": "en"
+    },
+    {
+      "term": "ዋጋሽን ትከፍያለሽ",
+      "category": "THREAT",
+      "lang": "am"
+    },
+    {
+      "term": "ትጸጸቻለሽ",
+      "category": "THREAT",
+      "lang": "am"
+    },
+    {
+      "term": "አሲድ",
+      "category": "THREAT",
+      "lang": "am"
+    },
+    {
+      "term": "waghashin tikefiyalesh",
+      "category": "THREAT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "titsetsechialesh",
+      "category": "THREAT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "asid",
+      "category": "THREAT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "ዋጋኺ ክትከፍሊ",
+      "category": "THREAT",
+      "lang": "ti"
+    },
+    {
+      "term": "ቪዲዮሽ",
+      "category": "BLACKMAIL",
+      "lang": "am"
+    },
+    {
+      "term": "videoshi",
+      "category": "BLACKMAIL",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "agalitshalew",
+      "category": "BLACKMAIL",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "elkalew le beteseboshi",
+      "category": "BLACKMAIL",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "ቪድዮኺ",
+      "category": "BLACKMAIL",
+      "lang": "ti"
+    },
+    {
+      "term": "le hulum agaralew",
+      "category": "BLACKMAIL",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "ከቤትሽ ውጪ ነኝ",
+      "category": "STALKING",
+      "lang": "am"
+    },
+    {
+      "term": "ke betish wichi negn",
+      "category": "STALKING",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "hulle eyayehush",
+      "category": "STALKING",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "ayehush",
+      "category": "STALKING",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "teketeyesh",
+      "category": "STALKING",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "ሰዒበኪ",
+      "category": "STALKING",
+      "lang": "ti"
+    },
+    {
+      "term": "እከታተለኪ",
+      "category": "STALKING",
+      "lang": "ti"
+    },
+    {
+      "term": "yemizgeba kifiya",
+      "category": "SCAM",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "bidir",
+      "category": "SCAM",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "ብር ይላኩ",
+      "category": "SCAM",
+      "lang": "am"
+    },
+    {
+      "term": "ብር ኣእትዉ",
+      "category": "SCAM",
+      "lang": "ti"
+    },
+    {
+      "term": "code lakilign",
+      "category": "PHISHING",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "yizegal",
+      "category": "PHISHING",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "ኮዱን ላኪልኝ",
+      "category": "PHISHING",
+      "lang": "am"
+    },
+    {
+      "term": "ፓስዎርድ",
+      "category": "PHISHING",
+      "lang": "ti"
+    },
+    {
+      "term": "egedlishalehu",
+      "category": "THREAT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "egedlshalehu",
+      "category": "THREAT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "egedlihalehu",
+      "category": "THREAT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "egelshalehu",
+      "category": "THREAT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "timochalesh",
+      "category": "THREAT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "timochialesh",
+      "category": "THREAT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "temochaleh",
+      "category": "THREAT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "atefashalehu",
+      "category": "THREAT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "atefashalew",
+      "category": "THREAT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "emetashalehu",
+      "category": "THREAT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "emetashalew",
+      "category": "THREAT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "agegnshalehu",
+      "category": "THREAT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "wagashin tikefyalesh",
+      "category": "THREAT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "waga tikefyalesh",
+      "category": "THREAT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "titsetsechalesh",
+      "category": "THREAT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "fotowochishin",
+      "category": "BLACKMAIL",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "fotowochshin",
+      "category": "BLACKMAIL",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "fotoshen",
+      "category": "BLACKMAIL",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "videoshin",
+      "category": "BLACKMAIL",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "vidioshin",
+      "category": "BLACKMAIL",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "videoshn",
+      "category": "BLACKMAIL",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "eletfalehu",
+      "category": "BLACKMAIL",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "eletifalehu",
+      "category": "BLACKMAIL",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "eletfalew",
+      "category": "BLACKMAIL",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "eletifalew",
+      "category": "BLACKMAIL",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "agalitshalehu",
+      "category": "BLACKMAIL",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "agaltshalew",
+      "category": "BLACKMAIL",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "lebetesebish",
+      "category": "BLACKMAIL",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "le betesebish",
+      "category": "BLACKMAIL",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "le beteseboch enegralehu",
+      "category": "BLACKMAIL",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "le hulum enegralehu",
+      "category": "BLACKMAIL",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "lehulum enegralew",
+      "category": "BLACKMAIL",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "mislishin",
+      "category": "BLACKMAIL",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "betishin awkalehu",
+      "category": "STALKING",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "betshn awkalew",
+      "category": "STALKING",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "yet endalesh awkalehu",
+      "category": "STALKING",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "yet endalesh awkalew",
+      "category": "STALKING",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "eyayehush new",
+      "category": "STALKING",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "eyayehush",
+      "category": "STALKING",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "eketatelshalehu",
+      "category": "STALKING",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "eketatelshalew",
+      "category": "STALKING",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "ke betish wuchi negn",
+      "category": "STALKING",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "zare ayehush",
+      "category": "STALKING",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "shermuta",
+      "category": "HARASSMENT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "shrmuta",
+      "category": "HARASSMENT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "sharmuta nesh",
+      "category": "HARASSMENT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "galemota nesh",
+      "category": "HARASSMENT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "dedeba",
+      "category": "HARASSMENT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "bushtam",
+      "category": "HARASSMENT",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "birr lakilign",
+      "category": "SCAM",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "br laki",
+      "category": "SCAM",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "genzeb laki",
+      "category": "SCAM",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "genzeb lak",
+      "category": "SCAM",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "loteri",
+      "category": "SCAM",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "teketerashal",
+      "category": "SCAM",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "ashenfehal",
+      "category": "SCAM",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "birr yilaku",
+      "category": "SCAM",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "kodun lakilign",
+      "category": "PHISHING",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "codun laki",
+      "category": "PHISHING",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "yemaregagecha kod",
+      "category": "PHISHING",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "yeyilef qal",
+      "category": "PHISHING",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "yeyilef kal",
+      "category": "PHISHING",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "linkun yichanu",
+      "category": "PHISHING",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "linkun techagni",
+      "category": "PHISHING",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "akauntish yizegal",
+      "category": "PHISHING",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "akawntish yizegal",
+      "category": "PHISHING",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "beaschekuay",
+      "category": "URGENCY",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "baschekuay",
+      "category": "URGENCY",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "zarewunu",
+      "category": "URGENCY",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "yemecheresha edl",
+      "category": "URGENCY",
+      "lang": "am-Latn"
+    },
+    {
+      "term": "kqetleki",
+      "category": "THREAT",
+      "lang": "ti-Latn"
+    },
+    {
+      "term": "keqetleki",
+      "category": "THREAT",
+      "lang": "ti-Latn"
+    },
+    {
+      "term": "kketleki",
+      "category": "THREAT",
+      "lang": "ti-Latn"
+    },
+    {
+      "term": "kqetleka",
+      "category": "THREAT",
+      "lang": "ti-Latn"
+    },
+    {
+      "term": "krekbeki",
+      "category": "THREAT",
+      "lang": "ti-Latn"
+    },
+    {
+      "term": "krehbeki",
+      "category": "THREAT",
+      "lang": "ti-Latn"
+    },
+    {
+      "term": "ktteasi",
+      "category": "THREAT",
+      "lang": "ti-Latn"
+    },
+    {
+      "term": "wagaki ktkefli",
+      "category": "THREAT",
+      "lang": "ti-Latn"
+    },
+    {
+      "term": "wagaxi ktkefli",
+      "category": "THREAT",
+      "lang": "ti-Latn"
+    },
+    {
+      "term": "sielki",
+      "category": "BLACKMAIL",
+      "lang": "ti-Latn"
+    },
+    {
+      "term": "seelki",
+      "category": "BLACKMAIL",
+      "lang": "ti-Latn"
+    },
+    {
+      "term": "kzergho",
+      "category": "BLACKMAIL",
+      "lang": "ti-Latn"
+    },
+    {
+      "term": "kizergho",
+      "category": "BLACKMAIL",
+      "lang": "ti-Latn"
+    },
+    {
+      "term": "videoki",
+      "category": "BLACKMAIL",
+      "lang": "ti-Latn"
+    },
+    {
+      "term": "vidioki",
+      "category": "BLACKMAIL",
+      "lang": "ti-Latn"
+    },
+    {
+      "term": "gezaki efelt",
+      "category": "STALKING",
+      "lang": "ti-Latn"
+    },
+    {
+      "term": "gezaxi efelt",
+      "category": "STALKING",
+      "lang": "ti-Latn"
+    },
+    {
+      "term": "abey kem zeleki efelt",
+      "category": "STALKING",
+      "lang": "ti-Latn"
+    },
+    {
+      "term": "seibeki",
+      "category": "STALKING",
+      "lang": "ti-Latn"
+    },
+    {
+      "term": "ekketateleki",
+      "category": "STALKING",
+      "lang": "ti-Latn"
+    },
+    {
+      "term": "hisum",
+      "category": "HARASSMENT",
+      "lang": "ti-Latn"
+    },
+    {
+      "term": "hsumti",
+      "category": "HARASSMENT",
+      "lang": "ti-Latn"
+    },
+    {
+      "term": "teawitkum",
+      "category": "SCAM",
+      "lang": "ti-Latn"
+    },
+    {
+      "term": "genzeb sdedu",
+      "category": "SCAM",
+      "lang": "ti-Latn"
+    },
+    {
+      "term": "genzeb sdedi",
+      "category": "SCAM",
+      "lang": "ti-Latn"
+    },
+    {
+      "term": "birr aetwu",
+      "category": "SCAM",
+      "lang": "ti-Latn"
+    },
+    {
+      "term": "kod sdedu",
+      "category": "PHISHING",
+      "lang": "ti-Latn"
+    },
+    {
+      "term": "kod sdedi",
+      "category": "PHISHING",
+      "lang": "ti-Latn"
+    },
+    {
+      "term": "code sdedi",
+      "category": "PHISHING",
+      "lang": "ti-Latn"
+    },
+    {
+      "term": "bqltuf",
+      "category": "URGENCY",
+      "lang": "ti-Latn"
+    },
+    {
+      "term": "bkltuf",
+      "category": "URGENCY",
+      "lang": "ti-Latn"
+    },
+    {
+      "term": "post adergalehu",
+      "category": "BLACKMAIL",
+      "lang": "mixed"
+    },
+    {
+      "term": "post aderegalehu",
+      "category": "BLACKMAIL",
+      "lang": "mixed"
+    },
+    {
+      "term": "post adergalew",
+      "category": "BLACKMAIL",
+      "lang": "mixed"
+    },
+    {
+      "term": "share adergalehu",
+      "category": "BLACKMAIL",
+      "lang": "mixed"
+    },
+    {
+      "term": "share adergalew",
+      "category": "BLACKMAIL",
+      "lang": "mixed"
+    },
+    {
+      "term": "nudeshin",
+      "category": "BLACKMAIL",
+      "lang": "mixed"
+    },
+    {
+      "term": "picshin",
+      "category": "BLACKMAIL",
+      "lang": "mixed"
+    },
+    {
+      "term": "pic shin",
+      "category": "BLACKMAIL",
+      "lang": "mixed"
+    },
+    {
+      "term": "screenshotshin",
+      "category": "BLACKMAIL",
+      "lang": "mixed"
+    },
+    {
+      "term": "post kgebro",
+      "category": "BLACKMAIL",
+      "lang": "mixed"
+    },
+    {
+      "term": "codun send",
+      "category": "PHISHING",
+      "lang": "mixed"
+    },
+    {
+      "term": "password lakilign",
+      "category": "PHISHING",
+      "lang": "mixed"
+    },
+    {
+      "term": "location lakilign",
+      "category": "STALKING",
+      "lang": "mixed"
+    },
+    {
+      "term": "locationshin awkalew",
+      "category": "STALKING",
+      "lang": "mixed"
+    },
+    {
+      "term": "i have your photos",
+      "category": "BLACKMAIL",
+      "lang": "en"
+    },
+    {
+      "term": "i have your pictures",
+      "category": "BLACKMAIL",
+      "lang": "en"
+    },
+    {
+      "term": "i have your videos",
+      "category": "BLACKMAIL",
+      "lang": "en"
+    },
+    {
+      "term": "your photos will",
+      "category": "BLACKMAIL",
+      "lang": "en"
+    },
+    {
+      "term": "your pictures will",
+      "category": "BLACKMAIL",
+      "lang": "en"
+    },
+    {
+      "term": "intimate photos",
+      "category": "BLACKMAIL",
+      "lang": "en"
+    },
+    {
+      "term": "intimate pictures",
+      "category": "BLACKMAIL",
+      "lang": "en"
+    },
+    {
+      "term": "intimate video",
+      "category": "BLACKMAIL",
+      "lang": "en"
+    },
+    {
+      "term": "i will post your",
+      "category": "BLACKMAIL",
+      "lang": "en"
+    },
+    {
+      "term": "i'll post your",
+      "category": "BLACKMAIL",
+      "lang": "en"
+    },
+    {
+      "term": "i will post them",
+      "category": "BLACKMAIL",
+      "lang": "en"
+    },
+    {
+      "term": "i'll post them",
+      "category": "BLACKMAIL",
+      "lang": "en"
+    },
+    {
+      "term": "i will post it online",
+      "category": "BLACKMAIL",
+      "lang": "en"
+    },
+    {
+      "term": "i will post it everywhere",
+      "category": "BLACKMAIL",
+      "lang": "en"
+    },
+    {
+      "term": "i will share your",
+      "category": "BLACKMAIL",
+      "lang": "en"
+    },
+    {
+      "term": "i'll share your",
+      "category": "BLACKMAIL",
+      "lang": "en"
+    },
+    {
+      "term": "i will share them",
+      "category": "BLACKMAIL",
+      "lang": "en"
+    },
+    {
+      "term": "leak your",
+      "category": "BLACKMAIL",
+      "lang": "en"
+    },
+    {
+      "term": "leak them",
+      "category": "BLACKMAIL",
+      "lang": "en"
+    },
+    {
+      "term": "i will tell everyone",
+      "category": "BLACKMAIL",
+      "lang": "en"
+    },
+    {
+      "term": "i'll tell everyone",
+      "category": "BLACKMAIL",
+      "lang": "en"
+    },
+    {
+      "term": "unless you pay",
+      "category": "BLACKMAIL",
+      "lang": "en"
+    },
+    {
+      "term": "unless you send",
+      "category": "BLACKMAIL",
+      "lang": "en"
+    },
+    {
+      "term": "or else i will",
+      "category": "BLACKMAIL",
+      "lang": "en"
+    },
+    {
+      "term": "or i will post",
+      "category": "BLACKMAIL",
+      "lang": "en"
+    },
+    {
+      "term": "or i will share",
+      "category": "BLACKMAIL",
+      "lang": "en"
+    },
+    {
+      "term": "si ajjeesa",
+      "category": "THREAT",
+      "lang": "om"
+    },
+    {
+      "term": "nan si ajjeesa",
+      "category": "THREAT",
+      "lang": "om"
+    },
+    {
+      "term": "si ajjeesuu nan danda'a",
+      "category": "THREAT",
+      "lang": "om"
+    },
+    {
+      "term": "lubbuu kee nan baasa",
+      "category": "THREAT",
+      "lang": "om"
+    },
+    {
+      "term": "si rukuta",
+      "category": "THREAT",
+      "lang": "om"
+    },
+    {
+      "term": "nan si rukuta",
+      "category": "THREAT",
+      "lang": "om"
+    },
+    {
+      "term": "si balleessa",
+      "category": "THREAT",
+      "lang": "om"
+    },
+    {
+      "term": "nan si balleessa",
+      "category": "THREAT",
+      "lang": "om"
+    },
+    {
+      "term": "ni gaabbita",
+      "category": "THREAT",
+      "lang": "om"
+    },
+    {
+      "term": "si miidha",
+      "category": "THREAT",
+      "lang": "om"
+    },
+    {
+      "term": "nan si miidha",
+      "category": "THREAT",
+      "lang": "om"
+    },
+    {
+      "term": "suuraa kee nan maxxansa",
+      "category": "BLACKMAIL",
+      "lang": "om"
+    },
+    {
+      "term": "suuraa kee maxxansa",
+      "category": "BLACKMAIL",
+      "lang": "om"
+    },
+    {
+      "term": "suuraa kee nan qooda",
+      "category": "BLACKMAIL",
+      "lang": "om"
+    },
+    {
+      "term": "suuraa kee qooda",
+      "category": "BLACKMAIL",
+      "lang": "om"
+    },
+    {
+      "term": "viidiyoo kee nan maxxansa",
+      "category": "BLACKMAIL",
+      "lang": "om"
+    },
+    {
+      "term": "viidiyoo kee qooda",
+      "category": "BLACKMAIL",
+      "lang": "om"
+    },
+    {
+      "term": "maatii keetti nan erga",
+      "category": "BLACKMAIL",
+      "lang": "om"
+    },
+    {
+      "term": "maatii keetti nan hima",
+      "category": "BLACKMAIL",
+      "lang": "om"
+    },
+    {
+      "term": "nama hundaatti nan hima",
+      "category": "BLACKMAIL",
+      "lang": "om"
+    },
+    {
+      "term": "suuraa qullaa",
+      "category": "BLACKMAIL",
+      "lang": "om"
+    },
+    {
+      "term": "yoo maallaqa hin ergine",
+      "category": "BLACKMAIL",
+      "lang": "om"
+    },
+    {
+      "term": "yoo hin ergine nan maxxansa",
+      "category": "BLACKMAIL",
+      "lang": "om"
+    },
+    {
+      "term": "mana kee nan beeka",
+      "category": "STALKING",
+      "lang": "om"
+    },
+    {
+      "term": "bakka jirtu nan beeka",
+      "category": "STALKING",
+      "lang": "om"
+    },
+    {
+      "term": "eessa akka jirtu nan beeka",
+      "category": "STALKING",
+      "lang": "om"
+    },
+    {
+      "term": "si hordofaa jira",
+      "category": "STALKING",
+      "lang": "om"
+    },
+    {
+      "term": "si ilaalaa jira",
+      "category": "STALKING",
+      "lang": "om"
+    },
+    {
+      "term": "har'a si arge",
+      "category": "STALKING",
+      "lang": "om"
+    },
+    {
+      "term": "qaanii hin qabdu",
+      "category": "HARASSMENT",
+      "lang": "om"
+    },
+    {
+      "term": "maallaqa ergi",
+      "category": "SCAM",
+      "lang": "om"
+    },
+    {
+      "term": "maallaqa naaf ergi",
+      "category": "SCAM",
+      "lang": "om"
+    },
+    {
+      "term": "qarshii ergi",
+      "category": "SCAM",
+      "lang": "om"
+    },
+    {
+      "term": "badhaasa moo'atte",
+      "category": "SCAM",
+      "lang": "om"
+    },
+    {
+      "term": "badhaasa argatte",
+      "category": "SCAM",
+      "lang": "om"
+    },
+    {
+      "term": "lootarii",
+      "category": "SCAM",
+      "lang": "om"
+    },
+    {
+      "term": "hojii argatte",
+      "category": "SCAM",
+      "lang": "om"
+    },
+    {
+      "term": "kaffaltii galmee",
+      "category": "SCAM",
+      "lang": "om"
+    },
+    {
+      "term": "koodii ergi",
+      "category": "PHISHING",
+      "lang": "om"
+    },
+    {
+      "term": "koodii naaf ergi",
+      "category": "PHISHING",
+      "lang": "om"
+    },
+    {
+      "term": "jecha icciitii kee",
+      "category": "PHISHING",
+      "lang": "om"
+    },
+    {
+      "term": "liinkii kana tuqi",
+      "category": "PHISHING",
+      "lang": "om"
+    },
+    {
+      "term": "herregni kee ni cufama",
+      "category": "PHISHING",
+      "lang": "om"
+    },
+    {
+      "term": "amma ergi",
+      "category": "URGENCY",
+      "lang": "om"
+    },
+    {
+      "term": "ariitiin",
+      "category": "URGENCY",
+      "lang": "om"
+    },
+    {
+      "term": "har'uma",
+      "category": "URGENCY",
+      "lang": "om"
+    },
+    {
+      "term": "carraa dhumaa",
+      "category": "URGENCY",
+      "lang": "om"
+    }
+  ]
+}

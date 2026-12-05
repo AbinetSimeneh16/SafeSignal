@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>SafeSignal</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <strong>SafeSignal</strong>
+      <select id="language" aria-label="Language">
+        <option value="en">English</option>
+        <option value="am">አማርኛ</option>
+        <option value="om">Afaan Oromoo</option>
+        <option value="ti">ትግርኛ</option>
+      </select>
+    </header>
+    <main>
+      <label for="message" id="label-message"></label>
+      <textarea id="message" rows="6"></textarea>
+      <p class="hint" id="hint-device"></p>
+      <button id="check" class="primary"></button>
+      <section id="result" hidden>
+        <div class="result-head">
+          <span id="level" class="badge"></span>
+          <span id="scripts" class="muted"></span>
+        </div>
+        <ul id="categories"></ul>
+        <p id="matches" class="muted"></p>
+        <h2 id="label-advice"></h2>
+        <ul id="advice"></ul>
+        <div class="actions">
+          <button id="open-guide" class="secondary"></button>
+          <button id="open-site" class="secondary"></button>
+        </div>
+        <p class="hint" id="hint-disclaimer"></p>
+      </section>
+      <details>
+        <summary id="label-settings"></summary>
+        <label for="site" id="label-site"></label>
+        <input id="site" type="url" placeholder="http://localhost:5173" />
+        <button id="save-site" class="secondary"></button>
+      </details>
+    </main>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

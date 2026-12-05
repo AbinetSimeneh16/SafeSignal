@@ -1,0 +1,69 @@
+# Render Blueprint: puts SafeSignal online (database + API + website).
+# Render dashboard → New → Blueprint → pick this GitHub repo. See docs/deploy-guide.md.
+
+databases:
+  - name: safesignal-db
+    plan: free
+    databaseName: safesignal
+    user: safesignal
+
+services:
+  # Django API
+  - type: web
+    name: safesignal-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt && python manage.py collectstatic --noinput
+    # Free services can't use a pre-deploy step, so migrations run at start.
+    # The check-in timer runs in the background next to the web server.
+    startCommand: >-
+      python manage.py migrate --noinput &&
+      (python manage.py process_checkins --loop &) &&
+      gunicorn config.wsgi:application --bind 0.0.0.0:$PORT --workers 2 --timeout 60
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.8"
+      - key: DEBUG
+        value: "false"
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DATABASE_URL
+        fromDatabase:
+          name: safesignal-db
+          property: connectionString
+      - key: CORS_ALLOWED_ORIGINS
+        sync: false # your website address, e.g. https://safesignal-web.onrender.com
+      - key: BACKEND_PUBLIC_URL
+        sync: false # this API's address, e.g. https://safesignal-api.onrender.com
+      - key: EMAIL_BACKEND
+        value: django.core.mail.backends.console.EmailBackend
+      - key: SMS_PROVIDER
+        value: console
+      - key: AI_PROVIDER
+        sync: false # anthropic, openai, or leave empty
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: AI_MODERATE_COMMUNITY
+        value: "true"
+
+  # React website
+  - type: web
+    name: safesignal-web
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm ci && npm run build
+    staticPublishPath: ./dist
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    envVars:
+      - key: VITE_API_BASE_URL
+        sync: false # the API address + /api, e.g. https://safesignal-api.onrender.com/api
+      - key: VITE_QUICK_EXIT_URL
+        value: https://www.google.com/search?q=weather+addis+ababa
+      - key: VITE_USE_MOCKS
+        value: "false"
